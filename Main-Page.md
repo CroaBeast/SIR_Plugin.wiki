@@ -1,1 +1,1 @@
-This wiki will explain ALL the features of the version 2.0 of S.I.R.
+This wiki have the main purpose **ALL** the features of this plugin.
