@@ -1,0 +1,1 @@
+This wiki will explain ALL the features of the version 2.0 of S.I.R.
